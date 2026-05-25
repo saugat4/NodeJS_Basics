@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at center, #0a0f24, #000);
+      color: #00eaff;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 40px;
+      letter-spacing: 2px;
+      text-shadow: 0 0 15px #00eaff;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00eaff; }
+      to { text-shadow: 0 0 25px #00eaff; }
+    }
+
+    a {
+      margin-top: 20px;
+      padding: 12px 30px;
+      font-size: 20px;
+      color: #000;
+      background: #00eaff;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #00eaff;
+    }
+
+    a:hover {
+      background: transparent;
+      color: #00eaff;
+      border: 2px solid #00eaff;
+      box-shadow: 0 0 25px #00eaff;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to the Homepage</h1>
+  <a href="/loginpage">Click Here</a>
+
+</body>
+</html>
